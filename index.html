@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Madkabalen er flyttet</title>
+    <script>
+      var OLD = /^\/madplan(\/|$)/
+      location.replace((OLD.test(location.pathname) ? location.pathname.replace(OLD, '/madkabalen/') : '/madkabalen/') + location.search + location.hash)
+    </script>
+    <meta http-equiv="refresh" content="0; url=/madkabalen/" />
+    <link rel="canonical" href="https://oskros.github.io/madkabalen/" />
+  </head>
+  <body>
+    <p>Madkabalen er flyttet. <a href="/madkabalen/">Åbn Madkabalen</a></p>
+  </body>
+</html>
